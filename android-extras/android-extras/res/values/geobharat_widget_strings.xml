@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">GEOBHARAT · DID YOU KNOW?</string>
+    <string name="widget_cta">Tap to play the quiz</string>
+    <string name="widget_next">Next</string>
+    <string name="widget_description">A new India geography fact every day.</string>
+    <string name="quiz_widget_title">GEOBHARAT · QUICK QUIZ</string>
+    <string name="quiz_widget_description">Answer an India geography question right from your home screen.</string>
+    <string name="streak_widget_description">Your daily streak and revision reminder.</string>
+    <string name="news_widget_title">GEOBHARAT · TODAY'S NEWS</string>
+    <string name="news_widget_description">Top current-affairs headlines for UPSC.</string>
+</resources>
