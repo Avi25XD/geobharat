@@ -1,0 +1,24 @@
+{
+  "name": "geobharat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GeoBharat - India geography quiz and learning app",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:setup": "node scripts/patch-android.js && cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/local-notifications": "^7.0.0",
+    "@capacitor/preferences": "^7.0.0",
+    "@capacitor/share": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}
