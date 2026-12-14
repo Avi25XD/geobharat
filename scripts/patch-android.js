@@ -37,6 +37,7 @@ const widgets = [
   ["QuizWidgetProvider", "quiz", "GeoBharat quick quiz", [appId + ".QUIZ_ANSWER", appId + ".QUIZ_NEXT"]],
   ["StreakWidgetProvider", "streak", "GeoBharat streak", []],
   ["NewsWidgetProvider", "news", "GeoBharat news", []],
+  ["RevisionWidgetProvider", "rev", "GeoBharat revise", [appId + ".REV_ANSWER", appId + ".REV_NEXT"]],
 ];
 {
   let xml = fs.readFileSync(mf, "utf8");

@@ -1,6 +1,222 @@
 {
- "updated": "2026-11-26T10:00:00.000Z",
+ "updated": "2026-12-13T06:00:00.000Z",
  "items": [
+  {
+   "g": "IR",
+   "t": [
+    "India's multialignment and the emerging multilateral order",
+    "भारत की बहुसंरेखण नीति और उभरती बहुपक्षीय व्यवस्था"
+   ],
+   "s": [
+    "India is pursuing multialignment, working with several power blocs at once, while the Prime Minister's four-nation visit (Czechia, Canada, the US and Belgium) and active roles in the Quad, BRICS and SCO show a push for reformed multilateralism.",
+    "भारत बहुसंरेखण की नीति पर चल रहा है, यानी एक साथ कई शक्ति समूहों से जुड़ाव। प्रधानमंत्री की चार देशों (चेकिया, कनाडा, अमेरिका और बेल्जियम) की यात्रा तथा क्वाड, ब्रिक्स और एससीओ में सक्रियता सुधारित बहुपक्षवाद की कोशिश दिखाती है।"
+   ],
+   "k": [
+    [
+     "Multialignment differs from the Cold War non-alignment",
+     "India is active in Quad, BRICS and SCO together",
+     "Theme: reformed multilateralism"
+    ],
+    [
+     "बहुसंरेखण शीत युद्ध के गुटनिरपेक्ष रुख से अलग है",
+     "भारत क्वाड, ब्रिक्स और एससीओ तीनों में सक्रिय है",
+     "विषय: सुधारित बहुपक्षवाद"
+    ]
+   ],
+   "id": "2026-12-12-1",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
+  {
+   "g": "ENV",
+   "t": [
+    "Digital transformation of forest governance",
+    "वन प्रशासन का डिजिटल रूपांतरण"
+   ],
+   "s": [
+    "Tools such as GIS, remote sensing, DGPS and geofencing are being used to map and monitor forest land, supported by portals like PARIVESH and Bhuvan and by land-record reforms such as ULPIN (Bhu-Aadhaar).",
+    "वन भूमि के मानचित्रण और निगरानी के लिए जीआईएस, रिमोट सेंसिंग, डीजीपीएस और जियोफेंसिंग का उपयोग हो रहा है। परिवेश और भुवन जैसे पोर्टल तथा यूएलपीआईएन (भू-आधार) जैसे भूमि-रिकॉर्ड सुधार इसमें सहायक हैं।"
+   ],
+   "k": [
+    [
+     "Legal base: Van (Sanrakshan Evam Samvardhan) Adhiniyam 1980 and Forest Rights Act 2006",
+     "Digital records can be evidence under Bharatiya Sakshya Adhiniyam 2023 (ss. 61-63)",
+     "Portals: PARIVESH, Bhuvan; scheme: DILRMP"
+    ],
+    [
+     "कानूनी आधार: वन (संरक्षण एवं संवर्धन) अधिनियम 1980 और वन अधिकार अधिनियम 2006",
+     "डिजिटल रिकॉर्ड भारतीय साक्ष्य अधिनियम 2023 (धारा 61-63) के तहत साक्ष्य हो सकते हैं",
+     "पोर्टल: परिवेश, भुवन; योजना: डीआईएलआरएमपी"
+    ]
+   ],
+   "id": "2026-12-12-2",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
+  {
+   "g": "ECO",
+   "t": [
+    "Composite BOT Toll-cum-Annuity model for highways",
+    "राष्ट्रीय राजमार्गों के लिए संयुक्त बीओटी टोल-कम-एन्युटी मॉडल"
+   ],
+   "s": [
+    "The Ministry of Road Transport and Highways has approved a composite BOT model that mixes toll collection with an assured annuity, to attract private investment in National Highways.",
+    "सड़क परिवहन और राजमार्ग मंत्रालय ने राष्ट्रीय राजमार्गों में निजी निवेश आकर्षित करने के लिए ऐसा संयुक्त बीओटी मॉडल मंजूर किया है जिसमें टोल वसूली के साथ सुनिश्चित एन्युटी भी मिलती है।"
+   ],
+   "k": [
+    [
+     "Viability gap funding of up to 40%",
+     "An additional 25% assured annuity",
+     "Implementing ministry: MoRTH"
+    ],
+    [
+     "व्यवहार्यता अंतर निधि 40% तक",
+     "अतिरिक्त 25% सुनिश्चित एन्युटी",
+     "क्रियान्वयन मंत्रालय: सड़क परिवहन एवं राजमार्ग मंत्रालय"
+    ]
+   ],
+   "id": "2026-12-12-3",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
+  {
+   "g": "ECO",
+   "t": [
+    "India and ADB sign three loans worth US$366.1 million",
+    "भारत और एडीबी ने 36.61 करोड़ डॉलर के तीन ऋण समझौतों पर हस्ताक्षर किए"
+   ],
+   "s": [
+    "India and the Asian Development Bank signed three loan agreements worth US$366.1 million for higher education, urban infrastructure and road connectivity in Karnataka, Nagaland and Sikkim.",
+    "भारत और एशियाई विकास बैंक ने कर्नाटक, नागालैंड और सिक्किम में उच्च शिक्षा, शहरी अवसंरचना और सड़क संपर्क के लिए 36.61 करोड़ डॉलर के तीन ऋण समझौतों पर हस्ताक्षर किए।"
+   ],
+   "k": [
+    [
+     "ADB: established 19 Dec 1966, headquarters in Manila",
+     "India is a founding member and the fourth-largest shareholder",
+     "Masato Kanda has been President since 24 Feb 2025"
+    ],
+    [
+     "एडीबी: स्थापना 19 दिसंबर 1966, मुख्यालय मनीला",
+     "भारत संस्थापक सदस्य और चौथा सबसे बड़ा शेयरधारक है",
+     "मासाटो कांडा 24 फरवरी 2025 से अध्यक्ष हैं"
+    ]
+   ],
+   "id": "2026-12-12-4",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
+  {
+   "g": "POL",
+   "t": [
+    "Postal ballot option for displaced persons in Manipur",
+    "मणिपुर के विस्थापितों के लिए डाक मतपत्र का विकल्प"
+   ],
+   "s": [
+    "The Election Commission has allowed internally displaced persons in Manipur to vote by postal ballot, using Form 12D, so that displacement does not cost them their vote.",
+    "चुनाव आयोग ने मणिपुर के आंतरिक विस्थापितों को फॉर्म 12डी के जरिए डाक मतपत्र से मतदान की सुविधा दी है, ताकि विस्थापन के कारण उनका मताधिकार न छूटे।"
+   ],
+   "k": [
+    [
+     "Legal basis: Section 60 of the Representation of the People Act 1951",
+     "Form 12D is the postal-ballot application",
+     "A 2024 amendment raised the senior-citizen age limit to above 85"
+    ],
+    [
+     "कानूनी आधार: लोक प्रतिनिधित्व अधिनियम 1951 की धारा 60",
+     "फॉर्म 12डी डाक मतपत्र का आवेदन है",
+     "2024 के संशोधन से वरिष्ठ नागरिक की आयु सीमा 85 वर्ष से अधिक हुई"
+    ]
+   ],
+   "id": "2026-12-12-5",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
+  {
+   "g": "ECO",
+   "t": [
+    "IRFC gets Maharatna status",
+    "आईआरएफसी को महारत्न का दर्जा"
+   ],
+   "s": [
+    "Indian Railway Finance Corporation has been granted Maharatna status, becoming the first railways CPSE and the 15th CPSE overall to get it.",
+    "भारतीय रेलवे वित्त निगम (आईआरएफसी) को महारत्न का दर्जा मिला है। यह दर्जा पाने वाला यह पहला रेलवे सीपीएसई और कुल 15वां सीपीएसई है।"
+   ],
+   "k": [
+    [
+     "Maharatna scheme introduced in 2010",
+     "Criteria: turnover above Rs 25,000 crore, net worth above Rs 15,000 crore, PAT above Rs 5,000 crore",
+     "Investment limit: Rs 5,000 crore or 15% of net worth"
+    ],
+    [
+     "महारत्न योजना 2010 में शुरू हुई",
+     "मानदंड: टर्नओवर 25,000 करोड़ रुपये से अधिक, निवल मूल्य 15,000 करोड़ से अधिक, शुद्ध लाभ 5,000 करोड़ से अधिक",
+     "निवेश सीमा: 5,000 करोड़ रुपये या निवल मूल्य का 15%"
+    ]
+   ],
+   "id": "2026-12-12-6",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
+  {
+   "g": "SOC",
+   "t": [
+    "Dholavira named a UN Tourism Best Tourism Village 2026",
+    "धोलावीरा यूएन टूरिज्म का सर्वश्रेष्ठ पर्यटन गांव 2026 घोषित"
+   ],
+   "s": [
+    "Dholavira in Gujarat was recognised as a UN Tourism Best Tourism Village for 2026, while Ahobilam in Andhra Pradesh was selected for the Upgrade Programme.",
+    "गुजरात के धोलावीरा को 2026 के लिए यूएन टूरिज्म का सर्वश्रेष्ठ पर्यटन गांव घोषित किया गया, जबकि आंध्र प्रदेश के अहोबिलम को अपग्रेड कार्यक्रम के लिए चुना गया।"
+   ],
+   "k": [
+    [
+     "The initiative began in 2021",
+     "A village can have at most 15,000 inhabitants",
+     "Each state may nominate at most 8 villages"
+    ],
+    [
+     "यह पहल 2021 में शुरू हुई",
+     "गांव की आबादी अधिकतम 15,000 हो सकती है",
+     "प्रत्येक राज्य अधिकतम 8 गांव नामित कर सकता है"
+    ]
+   ],
+   "id": "2026-12-12-7",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
+  {
+   "g": "ENV",
+   "t": [
+    "Eastern swamp deer recovers in Manas",
+    "मानस में पूर्वी दलदली हिरण की आबादी बढ़ी"
+   ],
+   "s": [
+    "The eastern swamp deer population in Manas National Park in Assam has risen from 5 in 2006 to 174 in April 2023, a rare conservation success.",
+    "असम के मानस राष्ट्रीय उद्यान में पूर्वी दलदली हिरण की संख्या 2006 में 5 से बढ़कर अप्रैल 2023 में 174 हो गई, जो संरक्षण की दुर्लभ सफलता है।"
+   ],
+   "k": [
+    [
+     "Found only in Kaziranga and Manas",
+     "IUCN: Vulnerable; CITES Appendix I; Schedule I of Wildlife Protection Act 1972",
+     "Local names: Dol Horina, Barasingha"
+    ],
+    [
+     "केवल काजीरंगा और मानस में पाया जाता है",
+     "आईयूसीएन: संवेदनशील; साइट्स परिशिष्ट I; वन्यजीव संरक्षण अधिनियम 1972 की अनुसूची I",
+     "स्थानीय नाम: डोल होरिना, बारहसिंगा"
+    ]
+   ],
+   "id": "2026-12-12-8",
+   "d": "2026-12-12",
+   "src": "Insights on India",
+   "u": "https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/"
+  },
   {
    "g": "SOC",
    "t": [
@@ -216,6 +432,268 @@
    "d": "2026-11-25",
    "src": "Insights on India",
    "u": "https://www.insightsonindia.com/2026/11/25/upsc-current-affairs-25-november-2026/"
+  }
+ ],
+ "quiz": [
+  {
+   "d": "2026-12-13",
+   "qs": [
+    {
+     "q": [
+      "IRFC, newly granted Maharatna status, is a CPSE of which ministry?",
+      "हाल ही में महारत्न का दर्जा पाने वाला आईआरएफसी किस मंत्रालय का सीपीएसई है?"
+     ],
+     "o": [
+      [
+       "Railways",
+       "Finance",
+       "Road Transport",
+       "Ports and Shipping"
+      ],
+      [
+       "रेल",
+       "वित्त",
+       "सड़क परिवहन",
+       "पत्तन एवं पोत परिवहन"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "IRFC is the first railways CPSE to become Maharatna.",
+      "आईआरएफसी महारत्न बनने वाला पहला रेलवे सीपीएसई है।"
+     ]
+    },
+    {
+     "q": [
+      "Where is the headquarters of the Asian Development Bank?",
+      "एशियाई विकास बैंक का मुख्यालय कहाँ है?"
+     ],
+     "o": [
+      [
+       "Manila",
+       "Tokyo",
+       "Singapore",
+       "Beijing"
+      ],
+      [
+       "मनीला",
+       "टोक्यो",
+       "सिंगापुर",
+       "बीजिंग"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "ADB was established on 19 December 1966 and is based in Manila.",
+      "एडीबी की स्थापना 19 दिसंबर 1966 को हुई और इसका मुख्यालय मनीला में है।"
+     ]
+    },
+    {
+     "q": [
+      "Eastern swamp deer (Dol Horina) survives only in which two protected areas?",
+      "पूर्वी दलदली हिरण (डोल होरिना) केवल किन दो संरक्षित क्षेत्रों में बचा है?"
+     ],
+     "o": [
+      [
+       "Kaziranga and Manas",
+       "Kanha and Bandhavgarh",
+       "Ranthambore and Sariska",
+       "Periyar and Bandipur"
+      ],
+      [
+       "काजीरंगा और मानस",
+       "कान्हा और बांधवगढ़",
+       "रणथंभौर और सरिस्का",
+       "पेरियार और बांदीपुर"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "Its remaining wild populations are in Kaziranga and Manas, both in Assam.",
+      "इसकी बची हुई जंगली आबादी असम के काजीरंगा और मानस में है।"
+     ]
+    },
+    {
+     "q": [
+      "Which form is used to apply for a postal ballot by eligible voters in India?",
+      "भारत में पात्र मतदाता डाक मतपत्र के लिए किस फॉर्म से आवेदन करते हैं?"
+     ],
+     "o": [
+      [
+       "Form 12D",
+       "Form 6",
+       "Form 7",
+       "Form 17C"
+      ],
+      [
+       "फॉर्म 12डी",
+       "फॉर्म 6",
+       "फॉर्म 7",
+       "फॉर्म 17सी"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "Form 12D is the postal ballot application.",
+      "फॉर्म 12डी डाक मतपत्र का आवेदन है।"
+     ]
+    },
+    {
+     "q": [
+      "The Maharatna scheme for CPSEs was introduced in which year?",
+      "सीपीएसई के लिए महारत्न योजना किस वर्ष शुरू हुई?"
+     ],
+     "o": [
+      [
+       "2010",
+       "1997",
+       "2005",
+       "2015"
+      ],
+      [
+       "2010",
+       "1997",
+       "2005",
+       "2015"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "Navratna came in 1997; Maharatna was added in 2010.",
+      "नवरत्न 1997 में आया; महारत्न 2010 में जोड़ा गया।"
+     ]
+    }
+   ]
+  },
+  {
+   "d": "2026-11-26",
+   "qs": [
+    {
+     "q": [
+      "Bali Jatra, held in Cuttack on the banks of the Mahanadi, commemorates the sea voyages of traders of which region?",
+      "महानदी के तट पर कटक में होने वाली बाली यात्रा किस क्षेत्र के व्यापारियों की समुद्री यात्राओं की स्मृति में मनाई जाती है?"
+     ],
+     "o": [
+      [
+       "Kalinga (Odisha)",
+       "Malabar (Kerala)",
+       "Gujarat",
+       "Coromandel (Tamil Nadu)"
+      ],
+      [
+       "कलिंग (ओडिशा)",
+       "मालाबार (केरल)",
+       "गुजरात",
+       "कोरोमंडल (तमिलनाडु)"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "It remembers Odisha's Sadhaba merchants who sailed to Bali, Java and other parts of Southeast Asia.",
+      "यह ओडिशा के साधबा व्यापारियों की याद दिलाती है जो बाली, जावा और दक्षिण-पूर्व एशिया के अन्य भागों तक समुद्री यात्रा करते थे।"
+     ]
+    },
+    {
+     "q": [
+      "Which statement about IIT Delhi – Abu Dhabi is correct?",
+      "आईआईटी दिल्ली – अबू धाबी के बारे में कौन-सा कथन सही है?"
+     ],
+     "o": [
+      [
+       "It is IIT Delhi's first offshore campus",
+       "It is the first IIT campus abroad, before Zanzibar",
+       "It offers only undergraduate courses",
+       "It is located in Dubai"
+      ],
+      [
+       "यह आईआईटी दिल्ली का पहला विदेशी परिसर है",
+       "यह ज़ांज़ीबार से पहले विदेश में पहला आईआईटी परिसर है",
+       "यहाँ केवल स्नातक पाठ्यक्रम हैं",
+       "यह दुबई में स्थित है"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "It is IIT Delhi's first offshore campus; IIT Madras Zanzibar was the first IIT campus abroad.",
+      "यह आईआईटी दिल्ली का पहला विदेशी परिसर है; विदेश में पहला आईआईटी परिसर आईआईटी मद्रास ज़ांज़ीबार था।"
+     ]
+    },
+    {
+     "q": [
+      "The Gopal Ratna Awards are given under which scheme of the Department of Animal Husbandry and Dairying?",
+      "गोपाल रत्न पुरस्कार पशुपालन और डेयरी विभाग की किस योजना के तहत दिए जाते हैं?"
+     ],
+     "o": [
+      [
+       "Rashtriya Gokul Mission",
+       "PM Kisan Samman Nidhi",
+       "Operation Flood",
+       "National Livestock Mission only"
+      ],
+      [
+       "राष्ट्रीय गोकुल मिशन",
+       "पीएम किसान सम्मान निधि",
+       "ऑपरेशन फ्लड",
+       "केवल राष्ट्रीय पशुधन मिशन"
+      ]
+     ],
+     "a": 0,
+     "f": [
+      "The awards honour dairy farmers, cooperatives and AI technicians under the Rashtriya Gokul Mission.",
+      "ये पुरस्कार राष्ट्रीय गोकुल मिशन के तहत डेयरी किसानों, सहकारी समितियों और एआई तकनीशियनों को दिए जाते हैं।"
+     ]
+    },
+    {
+     "q": [
+      "The End-of-Life Vehicles rules are built around which core environmental principle?",
+      "जीवन-अंत वाहन नियम किस मूल पर्यावरणीय सिद्धांत पर आधारित हैं?"
+     ],
+     "o": [
+      [
+       "Polluter Pays",
+       "Extended Producer Responsibility",
+       "Precautionary Principle",
+       "Public Trust Doctrine"
+      ],
+      [
+       "प्रदूषक भुगतान करे",
+       "विस्तारित उत्पादक उत्तरदायित्व",
+       "एहतियाती सिद्धांत",
+       "जन विश्वास सिद्धांत"
+      ]
+     ],
+     "a": 1,
+     "f": [
+      "Extended Producer Responsibility (EPR) makes automakers responsible for scrapping and recycling their vehicles.",
+      "विस्तारित उत्पादक उत्तरदायित्व (ईपीआर) वाहन निर्माताओं को अपने वाहनों के निपटान और पुनर्चक्रण के लिए उत्तरदायी बनाता है।"
+     ]
+    },
+    {
+     "q": [
+      "Under which Article can Parliament change the name of a state?",
+      "संसद किस अनुच्छेद के तहत किसी राज्य का नाम बदल सकती है?"
+     ],
+     "o": [
+      [
+       "Article 2",
+       "Article 3",
+       "Article 4",
+       "Article 368"
+      ],
+      [
+       "अनुच्छेद 2",
+       "अनुच्छेद 3",
+       "अनुच्छेद 4",
+       "अनुच्छेद 368"
+      ]
+     ],
+     "a": 1,
+     "f": [
+      "Article 3 lets Parliament alter a state's name by law, with the President's prior recommendation; the state legislature's views are not binding.",
+      "अनुच्छेद 3 संसद को राष्ट्रपति की पूर्व सिफ़ारिश से कानून द्वारा राज्य का नाम बदलने देता है; राज्य विधानमंडल की राय बाध्यकारी नहीं है।"
+     ]
+    }
+   ]
   }
  ]
 }

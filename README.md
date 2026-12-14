@@ -155,6 +155,16 @@ To make a numbered release instead, push a tag: `git tag v1.0.0 && git push --ta
       ".read": "auth != null",
       ".indexOn": ["r"],
       "$uid": { ".write": "auth != null && auth.uid === $uid" }
+    },
+    "weekly": {
+      "$week": {
+        ".read": "auth != null",
+        ".indexOn": ["p"],
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "newData.hasChildren(['n','p','g']) && newData.child('n').isString() && newData.child('n').val().length <= 14 && newData.child('p').isNumber() && newData.child('p').val() <= 100000"
+        }
+      }
     }
   }
 }
@@ -186,7 +196,7 @@ Never tap your own live ads: use test mode while testing, or your account can be
 - "Fact of the day" card, and new badges: 14-day streak, 30-day streak, Challenger.
 
 ## Round 6: News tab (current affairs for UPSC)
-The News tab shows UPSC-relevant India news in English and Hindi, grouped by day, with topic filters and a star to save stories (saved stories stay even after the 90-day rotation). The app ships with a starter set and works offline from the last copy it downloaded.
+The News tab shows UPSC-relevant India news in English and Hindi, showing only the newest day's stories (older ones disappear), with topic filters and a star to save stories (saved stories are kept on the phone for good). The app ships with a starter set and works offline from the last copy it downloaded.
 
 To get new stories every morning (6:00 IST):
 1. Create an API key at console.anthropic.com (Settings > API keys). Set a small monthly spend limit there.
@@ -208,3 +218,28 @@ Long-press the home screen > Widgets > GeoBharat. Four widgets now exist:
 How it works: the app writes small values with the Capacitor **Preferences** plugin (`gb_streak`, `gb_due`, `gb_news`), and the widgets read them. `scripts/patch-android.js` now copies every widget and registers it, so nothing manual is needed. The Streak and News widgets show a friendly hint until the app has been opened once after the update.
 
 **You must:** upload the changed files (`package.json`, `scripts/patch-android.js`, `android-extras/`, `www/`) and rebuild. The widget code compiles against stand-ins here, but I could not run a real Android build, so check the first build's Actions log and try each widget on a phone.
+
+## Round 9: Paper Lab (Practice tab)
+- **Check paper:** add up to 6 photos of a test or exam paper (question paper, marked answers or handwritten answers). The AI reads it, gives the answer key, marks what you attempted, lists strong and weak topics and tips, with a question-by-question review.
+- **New paper:** makes a fresh paper in the style of UPSC Prelims (statement, match-the-list and Statement I/II questions), UPPSC Prelims (more direct and Uttar Pradesh content), or UPSC / UPPSC Mains (descriptive questions with marks, word limit and answer outline). Choose subject, topics, 10 or 20 questions and standard or hard. Prelims-style papers play in the normal quiz screen (no timer, with the star for Marked questions). Papers are saved on the phone (Saved tab, up to 12).
+- **AI access:** in the web page inside Claude it uses your Claude account. In the installed Android app and the GitHub web version, open Paper Lab and paste your own Anthropic API key (console.anthropic.com > API keys). It is stored only on that device and sent only to Anthropic. A paper usually costs a few rupees or less; set a small spend limit in the console.
+- AI can misread handwriting or make mistakes, and the "style of" papers are AI-written, not real past papers. Verify important answers from a standard book.
+
+## Round 10: ten new things
+- **Today's news quiz** (Practice): 5 fresh bilingual questions made from the latest news notes. `scripts/fetch-ca.js` now makes a second AI call (no web search, small cost) after the news and stores the last 3 days of questions as `quiz` in `www/ca/ca.json`. A seed quiz is included. If the quiz call fails, the news still publishes.
+- **Weekly leaderboard** (Quiz > Ranked screen): every round of 5 or more questions earns points (10 per correct answer, +20 for a perfect round, ranked duels add their points). Points are kept on the phone and reset every Monday. With Firebase switched on (see the ranked section above, and note the new `weekly` rules) the top 10 of the week are shown; without it the player still sees their own points. **You must** paste the updated rules into Firebase.
+- **Streak freeze:** one freeze every 7 days keeps the streak alive across exactly one missed day. It is used automatically when you play after missing a day (a toast says so). The Streak widget also understands it.
+- **Map practice:** two new tile-map modes, "Guess from a clue" (36 clues) and "Neighbours" (tap any state that shares a border with the named one).
+- **Write answer** (Paper Lab, 4th tab): a Mains question (10 built-in, or any question from a saved descriptive paper, via "Write this answer"), a box with a live word counter, and AI feedback: score, strengths, gaps, a stronger introduction and tips. The last 20 answers are kept on the device. Needs the same AI access as the rest of Paper Lab.
+- **Study plan** (top of Practice): set the exam date and time per day (30 / 60 / 90 minutes). Each day shows a checklist (lesson on a weak topic, 10 practice questions, revision, news, and for 90 minutes a Mains answer) that ticks itself as you do the tasks.
+- **Revise widget** (Android, 4x3): re-asks up to 5 questions you got wrong, answer right on the home screen. The app pushes them as `gb_rev`. New files: `android-extras/java/RevisionWidgetProvider.java`, `android-extras/res/xml/rev_widget_info.xml`, a line in `geobharat_widget_strings.xml` and in `scripts/patch-android.js`.
+- Not done on purpose: offline download pack and the rating prompt / share card.
+
+**You must:** upload the changed files (`www/`, `scripts/`, `android-extras/`) and rebuild; paste the new Firebase rules if you use Firebase. Tested here in a browser with mocks; the new Android widget compiles against stand-ins but was not run on a real phone.
+
+
+## Round 11: real-outline map and fresh news
+
+- The Practice map is now drawn from state outlines traced from a political map of India (simplified, not to scale, not an official boundary). Tiny territories are dots.
+- The News tab and the News widget show only the newest day. Old stories vanish; starred ones stay in Saved. The News widget downloads `ca/ca.json` from GitHub Pages by itself about once an hour, so it changes even if the app is not opened.
+- For the news to change every day, the repo secret `ANTHROPIC_API_KEY` must be set and the "Daily current affairs" workflow must run (Actions, Run workflow, to test). Without it `ca/ca.json` stays as uploaded. It now keeps 7 days.

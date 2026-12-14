@@ -1,5 +1,5 @@
 /* GeoBharat service worker: works offline after the first visit */
-const CACHE = "geobharat-v8";
+const CACHE = "geobharat-v12";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./privacy.html"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
